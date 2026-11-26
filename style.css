@@ -1,21 +1,30 @@
-@media (max-width:991px) {
-    body.poster {
-        margin-top: 60vh;
-    }
+@media (max-width: 991px) {
+  body.poster {
+    margin-top: 60vh;
+  }
 }
 
 body.poster {
-    background-attachment: fixed;
+  background-attachment: fixed;
 }
 
 .top-5 {
-    top: 5px;
+  top: 5px;
 }
 
 p {
-    font-size: 16pt;
+  font-size: 16pt;
 }
 
 :root {
-    scroll-behavior: smooth;
+  scroll-behavior: smooth;
+}
+
+.tech-tag {
+  display: inline-block;
+  padding: 4px 10px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 6px;
 }

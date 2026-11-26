@@ -21,3 +21,12 @@ p {
 .code-block code {
     font-family: inherit;
 }
+
+.tech-tag {
+    display: inline-block;
+    padding: 4px 10px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 6px;
+}
