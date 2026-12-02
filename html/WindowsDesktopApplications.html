@@ -109,9 +109,7 @@
             <div class="col-xl-6 my-5">
               <img
                 src="../assets/gifs/CrosshairPreviewInGame.gif"
-                width="400"
-                height="600"
-                class="bg-white img-fluid shadow w-100"
+                class="bg-white img-fluid shadow w-100 rounded-2"
                 style="object-fit: cover"
                 data-pg-alt-review="image"
               />
@@ -146,9 +144,9 @@
                 <h4 class="fw-bold h4 mb-2 text-primary">
                   Adaptive Crosshair Overlay
                 </h4>
-                <span class="tech-tag bg-dark text-white align-content-center">C#</span>
-                <span class="tech-tag bg-dark text-white align-content-center">.NET</span>
-                <span class="tech-tag bg-dark text-white align-content-center">Windows Forms</span>
+                <span class="tech-tag bg-dark text-white">C#</span>
+                <span class="tech-tag bg-dark text-white">.NET</span>
+                <span class="tech-tag bg-dark text-white">Windows Forms</span>
               </div>
 
               <p class="mb-2 text-white">
@@ -162,7 +160,7 @@
               <a
                 type="button"
                 class="btn btn-primary px-2 mt-auto mb-3 mb-lg-0 align-self-start text-black"
-                href="https://github.com/LegoTheEpicBuilder"
+                href="https://github.com/LegoTheEpicBuilder/ScreenCrosshair"
                 target="_blank"
                 >Check it out here</a
               >
@@ -180,9 +178,9 @@
             <div class="col-lg-6 d-flex flex-column">
               <div class="d-flex flex-wrap gap-2">
                 <h4 class="fw-bold mb-1 text-primary">Auto Clicker</h4>
-                <span class="tech-tag bg-dark text-white align-content-center">C#</span>
-                <span class="tech-tag bg-dark text-white align-content-center">.NET</span>
-                <span class="tech-tag bg-dark text-white align-content-center">Windows Forms</span>
+                <span class="tech-tag bg-dark text-white">C#</span>
+                <span class="tech-tag bg-dark text-white">.NET</span>
+                <span class="tech-tag bg-dark text-white">Windows Forms</span>
               </div>
 
               <p class="mb-2 text-white">
@@ -195,7 +193,7 @@
              <a
                 type="button"
                 class="btn btn-primary px-2 mt-auto mb-3 mb-lg-0 align-self-start text-black"
-                href="https://github.com/LegoTheEpicBuilder"
+                href="https://github.com/LegoTheEpicBuilder/AutoClicker"
                 target="_blank"
                 >Check it out here</a
               >
@@ -216,9 +214,9 @@
                 <h4 class="fw-bold mb-1 text-primary">
                   Tower Stats Manager
                 </h4>
-                <span class="tech-tag bg-dark text-white align-content-center">C#</span>
-                <span class="tech-tag bg-dark text-white align-content-center">.NET</span>
-                <span class="tech-tag bg-dark text-white align-content-center">Windows Forms</span>
+                <span class="tech-tag bg-dark text-white">C#</span>
+                <span class="tech-tag bg-dark text-white">.NET</span>
+                <span class="tech-tag bg-dark text-white">Windows Forms</span>
               </div>
 
               <p class="mb-2 text-white">
@@ -231,7 +229,7 @@
               <a
                 type="button"
                 class="btn btn-primary px-2 mt-auto mb-3 mb-lg-0 align-self-start text-black"
-                href="https://github.com/LegoTheEpicBuilder"
+                href="https://github.com/LegoTheEpicBuilder/ChronoWarfareStats"
                 target="_blank"
                 >Check it out here</a
               >
@@ -250,13 +248,13 @@
         <h4 class="fw-bold mb-1 text-primary">
             Simple Keybind Manager
         </h4>
-        <span class="tech-tag bg-dark text-white align-content-center">C#</span>
-        <span class="tech-tag bg-dark text-white align-content-center">.NET</span>
-        <span class="tech-tag bg-dark text-white align-content-center">Windows Forms</span>
-        <span class="tech-tag bg-dark text-white align-content-center">Custom Library</span>
+        <span class="tech-tag bg-dark text-white">C#</span>
+        <span class="tech-tag bg-dark text-white">.NET</span>
+        <span class="tech-tag bg-dark text-white">Windows Forms</span>
+        <span class="tech-tag bg-dark text-white">Custom Library</span>
     </div>
 
-    <p class="mb-2 text-white">
+    <p class="my-2 text-white">
       A lightweight library designed to simplify the process of implementing global keyboard shortcuts in Windows applications.
 
       <br/><br/>
@@ -264,15 +262,26 @@
       Instead of manually handling low-level Windows API calls and key registration, developers can use a straightforward interface 
       to create and manage keybinds. The library abstracts away much of the underlying complexity while remaining flexible enough to 
       support future extensions.
+    </p>
 
-      <br/><br/>
+    <a
+                type="button"
+                class="btn btn-primary px-2 mt-auto mb-3 mb-lg-0 align-self-start text-black ms-3"
+                style="min-width: 50px; max-width: 150px;"
+                href="https://github.com/LegoTheEpicBuilder/Keybind-Manager"
+                target="_blank"
+                >Check it out here</a
+              >
 
+    <p class="my-2 text-white">
       Creating a keybind is straightforward: simply specify the key
       you want to bind and the handle of the target Windows Forms window.
     </p>
 
+    
+
     <button
-        class="btn btn-primary btn-sm mb-2 ms-3"
+        class="btn btn-primary px-2 mt-auto mb-3 mb-lg-0 align-self-start text-black ms-3"
         style="min-width: 50px; max-width: 150px;"
         type="button"
         data-bs-toggle="collapse"
@@ -286,14 +295,14 @@
         <pre class="code-block"><code class="language-csharp">Keybind closeProgram = new Keybind(windowHandle, Keys.Escape);</code></pre>
     </div>
 
-    <p class="mb-2 text-white">
+    <p class="my-2 text-white">
         To process keybind inputs, call WndProc() from your form's own
         WndProc method. This allows the library to intercept and handle
         keyboard messages.
     </p>
 
     <button
-        class="btn btn-primary btn-sm mb-2 ms-3"
+        class="btn btn-primary px-2 mt-auto mb-3 mb-lg-0 align-self-start text-black ms-3"
         style="min-width: 50px; max-width: 150px;"
         type="button"
         data-bs-toggle="collapse"
@@ -312,15 +321,15 @@
 }</code></pre>
     </div>
 
-    <p class="mb-2 text-white">
+    <p class="my-2 text-white">
         Once configured, you can activate a keybind using Register()
         and deactivate it using Unregister(). The library also supports
         events for when a key is triggered, held down, or released.
     </p>
 
     <button
-        class="btn btn-primary btn-sm ms-3"
-        style="min-width: 50px; max-width: 150px;"
+        class="btn btn-primary px-2 mt-auto mb-3 mb-lg-0 align-self-start text-black ms-3"
+        style="min-width: 50px; max-width: 200px;"
         type="button"
         data-bs-toggle="collapse"
         data-bs-target="#exampleCode"
